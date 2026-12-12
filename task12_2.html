@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bootstrap Website</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+
+</head>
+<body>
+    
+    <div class="container my-5">
+        
+        <div class="card shadow">
+            
+            <div class="card-header bg-primary text-white text-center">
+                <h2>Student Registration Form</h2>
+                <p class="mb-0">Enter your details below</p>
+            </div>
+            
+            <div class="card-body">
+                
+                <form class="row g-3 needs-validation" novalidate>
+                    
+                    <!-- Full Name -->
+                     <div class="col-md-6">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" required>
+                        <div class="invalid-feedback">
+                            Please enter your full name.
+                        </div>
+                    </div>
+                    
+                    <!-- Email -->
+                     <div class="col-md-6">
+                        <label class="form-label">Email Address</label>
+                        <div class="input-group">
+                            <span class="input-group-text">@</span>
+                            <input type="email" class="form-control"
+                            placeholder="example@gmail.com" required>
+                        </div>
+                        <div class="invalid-feedback">
+                            Please enter a valid email.
+                        </div>
+                    </div>
+                    
+                    <!-- Password -->
+                    
+                    <div class="col-md-6">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-control" required>
+                        <div class="invalid-feedback">
+                            Please enter your password.
+                        </div>
+                    </div>
+                    
+                    <!-- Age -->
+                     <div class="col-md-6">
+                        <label class="form-label">Age</label>
+                        <input type="number" class="form-control" min="1" required>
+                        <div class="invalid-feedback">
+                            Please enter your age.
+                        </div>
+                    </div>
+                    <!-- Date of Birth -->
+                     <div class="col-md-6">
+                        <label class="form-label">Date of Birth</label>
+                        <input type="date" class="form-control" required>
+                        <div class="invalid-feedback">
+                            Please select your date of birth.
+                        </div>
+                    </div>
+                    <!-- Department -->
+                     <div class="col-md-6">
+                        <label class="form-label">Department</label>
+                        <select class="form-select" required>
+                            <option value="">Choose Department</option>
+                            <option>Computer Science</option>
+                            <option>Software Engineering</option>
+                            <option>Information Technology</option>
+                            <option>Electrical Engineering</option>
+                        </select>
+                        <div class="invalid-feedback">
+                            Please select a department.
+                        </div>
+                    </div>
+                    <!-- Gender -->
+                     <div class="col-md-6">
+                        <label class="form-label d-block">Gender</label>
+                        
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio"
+                            name="gender" required>
+                            <label class="form-check-label">Male</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio"
+                            name="gender">
+                            <label class="form-check-label">Female</label>
+                        </div>
+                    </div>
+
+                    <!-- Interests -->
+
+                    <div class="col-md-6">
+        
+                        <label class="form-label d-block">Interests</label>
+
+        
+                        <div class="form-check form-check-inline">
+           
+                            <input class="form-check-input" type="checkbox">
+            
+                            <label class="form-check-label">Programming</label>
+        
+                        </div>
+
+       
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox">
+            
+                            <label class="form-check-label">Sports</label>
+        
+                        </div>
+
+        
+                        <div class="form-check form-check-inline">
+            
+                            <input class="form-check-input" type="checkbox">
+            
+                            <label class="form-check-label">Reading</label>
+        
+                        </div>
+    
+                    </div>
+
+    
+    
+                    <!-- Address -->
+    
+                    <div class="col-12">
+       
+                        <div class="form-floating">
+            
+                            <textarea class="form-control"
+                     
+                            placeholder="Enter your address"
+                      
+                            style="height: 100px"></textarea>
+           
+                            <label>Address</label>
+        
+                        </div>
+    
+                    </div>
+
+    
+                    <!-- File Upload -->
+    
+                    <div class="col-md-6">
+        
+                        <label class="form-label">Upload Your Photo</label>
+        
+                        <input type="file" class="form-control">
+    
+                    </div>
+                    <!-- Range -->
+    
+                    <div class="col-md-6">
+        
+                        <label class="form-label">Your Skill Level</label>
+        
+                        <input type="range" class="form-range"
+              
+                        min="0" max="100">
+    
+                    </div>
+
+    
+                    <!-- Switch -->
+    
+                    <div class="col-12">
+        
+                        <div class="form-check form-switch">
+            
+                            <input class="form-check-input" type="checkbox"
+                   
+                            role="switch">
+            
+                            <label class="form-check-label">
+                
+                                I agree to the terms and conditions
+            
+                            </label>
+        
+                        </div>
+    
+                    </div>
+
+    
+                    <!-- Buttons -->
+    
+                    <div class="col-12 text-center">
+        
+                        <button type="submit" class="btn btn-success">
+            
+                            Submit Registration
+        
+                        </button>
+
+        
+                        <button type="reset" class="btn btn-secondary">
+            
+                            Reset Form
+        
+        
+                        </button>
+    
+                    </div>
+
+
+                </form>
+                <!-- Form Validation Script -->
+                 <script>
+                 (function () {
+                    'use strict';
+                    const forms = document.querySelectorAll('.needs-validation');
+                    
+                    Array.from(forms).forEach(function (form) 
+                    {
+                        form.addEventListener('submit', function (event) {
+                            if (!form.checkValidity()) 
+                            {
+                                event.preventDefault();
+                                event.stopPropagation();
+                            }
+                            form.classList.add('was-validated');
+                         });
+                         });
+                         })();
+                         </script>
+
+
+            
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

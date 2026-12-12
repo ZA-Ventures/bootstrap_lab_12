@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bootstrap Website</title>
+
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">TechZone</a>
+            <button class="navbar-toggler" type="button"data-bs-toggle="collapse"data-bs-target="#myNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="myNavbar">
+                <ul class="navbar-nav ms-auto">
+                    
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Services</a>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#"data-bs-toggle="dropdown">
+                            Courses
+                        </a>
+                        
+                        <ul class="dropdown-menu">
+                            <li>
+                                
+                                <a class="dropdown-item" href="#">HTML</a>
+                            </li>
+                            
+                            <li>
+                                <a class="dropdown-item" href="#">CSS</a>
+                            </li>
+                            
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            
+                            <li>
+                                <a class="dropdown-item" href="#">Bootstrap</a>
+                            </li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link disabled" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        
+        <h2 class="text-center mb-4">Our Courses</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-header">
+                        Beginner Course
+                    </div>
+                    <img src="https://placehold.co/600x300/0d6efd/ffffff?text=HTML"
+                    class="card-img-top" alt="HTML">
+                    
+                    <div class="card-body">
+                        <h5 class="card-title">HTML</h5>
+                        <p class="card-text">
+                            Learn the basic structure of websites using HTML,
+                        </p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>  
+            </div>
+            <!-- Card 2 -->
+             <div class="col">
+                <div class="card h-100">
+                    
+                    <img src="https://placehold.co/600x300/6610f2/ffffff?text=CSS"
+                    class="card-img-top" alt="CSS">
+                    
+                    <div class="card-body">
+                        <h5 class="card-title">CSS</h5>
+                        
+                        <p class="card-text">
+                            Learn how to style websites with colors, fonts and layouts.
+                        </p>
+                        
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                    
+                    <div class="card-footer">
+                        Intermediate Course
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 3 -->
+             <div class="col">
+                <div class="card h-100">
+                    
+                    <img src="https://placehold.co/600x300/198754/ffffff?text=Bootstrap"
+                    class="card-img-top" alt="Bootstrap">
+                    <div class="card-body">
+                        <h5 class="card-title">Bootstrap</h5>
+                        <p class="card-text">
+                            Learn to create responsive websites using Bootstrap.
+                        </p>
+                        
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 4: JavaScript -->
+             <div class="col">
+                <div class="card h-100">
+                    
+                    <img src="https://placehold.co/600x300/dc3545/ffffff?text=JavaScript"
+                    class="card-img-top" alt="JavaScript">
+                    
+                    <div class="card-body">
+                        
+                        <h5 class="card-title">JavaScript</h5>
+                        <p class="card-text">
+                            Learn JavaScript to make websites interactive and dynamic.
+                        </p>
+                        
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 5: Horizontal Card -->
+             <div class="col">
+                
+                <div class="card h-100">
+                    
+                    <div class="row g-0 h-100">
+                        <div class="col-md-4">
+                            <img src="https://placehold.co/300x400/ffc107/212529?text=Python"
+                            class="img-fluid rounded-start h-100"
+                            style="object-fit: cover;" alt="Python">
+                        </div>
+                        
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <h5 class="card-title">Python</h5>
+                                <p class="card-text">
+                                    Learn Python programming and develop problem-solving skills.
+                                </p>
+                                <a href="#" class="btn btn-primary">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 6: Image Overlay -->
+             <div class="col">
+                <div class="card h-100 text-bg-dark">
+                    
+                    <img src="https://placehold.co/600x350/343a40/ffffff?text=Web+Development"
+                    class="card-img h-100"
+                    style="object-fit: cover;" alt="Web Development">
+                    <div class="card-img-overlay">
+                        <h5 class="card-title">Web Development</h5>
+                        <p class="card-text">
+                            Become a professional web developer by learning modern technologies.
+                        </p>
+                        
+                        <a href="#" class="btn btn-light">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

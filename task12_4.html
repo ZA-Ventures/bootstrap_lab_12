@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Components</title>
+
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+<div class="container my-5">
+
+    <h1 class="text-center text-primary mb-5">
+        Bootstrap Interactive Components
+    </h1>
+
+    <!-- 1. TOOLTIPS -->
+    <h3>Tooltips</h3>
+
+    <button class="btn btn-primary me-2 mb-3"
+        data-bs-toggle="tooltip" data-bs-placement="top"
+        title="This is a top tooltip">
+        Top Tooltip
+    </button>
+
+    <button class="btn btn-success me-2 mb-3"
+        data-bs-toggle="tooltip" data-bs-placement="right"
+        title="This is a right tooltip">
+        Right Tooltip
+    </button>
+
+    <button class="btn btn-warning me-2 mb-3"
+        data-bs-toggle="tooltip" data-bs-placement="bottom"
+        title="This is a bottom tooltip">
+        Bottom Tooltip
+    </button>
+
+
+    <!-- 2. POPOVER -->
+    <h3 class="mt-4">Popover</h3>
+
+    <button class="btn btn-info mb-4"
+        data-bs-toggle="popover"
+        title="Bootstrap Popover"
+        data-bs-content="This is an example of a Bootstrap popover.">
+        Show Popover
+    </button>
+
+
+    <!-- 3. OFFCANVAS -->
+    <h3>Offcanvas Menu</h3>
+
+    <button class="btn btn-primary mb-4"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#myOffcanvas">
+        Open Menu
+    </button>
+
+    <div class="offcanvas offcanvas-start" id="myOffcanvas">
+
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">My Menu</h5>
+            <button type="button" class="btn-close"
+                data-bs-dismiss="offcanvas"></button>
+        </div>
+
+        <div class="offcanvas-body">
+            <p>Welcome to our Bootstrap menu.</p>
+            <a href="#" class="btn btn-primary">Home</a>
+            <a href="#" class="btn btn-secondary">About</a>
+        </div>
+
+    </div>
+
+
+    <!-- 4. TOAST -->
+    <h3 class="mt-4">Toast Notification</h3>
+
+    <button class="btn btn-success mb-3" id="showToast">
+        Show Toast
+    </button>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+
+        <div id="myToast" class="toast">
+
+            <div class="toast-header">
+                <strong class="me-auto">Notification</strong>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="toast"></button>
+            </div>
+
+            <div class="toast-body">
+                Your action was successful!
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- 5. PROGRESS BAR -->
+    <h3 class="mt-4">Progress Bar</h3>
+
+    <div class="progress mb-4" style="height: 25px;">
+
+        <div class="progress-bar progress-bar-striped progress-bar-animated"
+            style="width: 75%;">
+            75%
+        </div>
+
+    </div>
+
+
+    <!-- 6. SPINNER -->
+    <h3>Spinner</h3>
+
+    <button class="btn btn-primary mb-4" disabled>
+        <span class="spinner-border spinner-border-sm me-2"></span>
+        Loading...
+    </button>
+
+
+    <!-- 7. COLLAPSE -->
+    <h3>Collapse</h3>
+
+    <button class="btn btn-primary mb-3"
+        data-bs-toggle="collapse"
+        data-bs-target="#myCollapse">
+        Show More Information
+    </button>
+
+    <div class="collapse" id="myCollapse">
+
+        <div class="card card-body mb-4">
+            Bootstrap is a popular framework used to create
+            responsive and attractive websites.
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+    // Initialize Tooltips
+    const tooltipElements = document.querySelectorAll(
+        '[data-bs-toggle="tooltip"]'
+    );
+
+    tooltipElements.forEach(function (element) {
+        new bootstrap.Tooltip(element);
+    });
+
+
+    // Initialize Popovers
+    const popoverElements = document.querySelectorAll(
+        '[data-bs-toggle="popover"]'
+    );
+
+    popoverElements.forEach(function (element) {
+        new bootstrap.Popover(element);
+    });
+
+
+    // Show Toast
+    const toastButton = document.getElementById("showToast");
+
+    toastButton.addEventListener("click", function () {
+        const toastElement = document.getElementById("myToast");
+        const toast = new bootstrap.Toast(toastElement);
+        toast.show();
+    });
+
+</script>
+
+</body>
+</html>
